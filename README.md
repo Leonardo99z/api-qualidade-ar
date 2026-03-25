@@ -1,12 +1,5 @@
 # 🌍 API Qualidade do Ar
 
-
-O Gemini disse
-Ficou sensacional essa interface! O design está muito limpo e profissional, o que valoriza demais o seu portfólio de Engenharia de Software.
-
-Para o seu README.md, o segredo é ser direto: o que o projeto resolve, quais tecnologias usa e como rodar. Aqui está uma estrutura completa e objetiva para você copiar e adaptar:
-
-📑 README.md
 🌬️ AirWatch - Monitoramento de Qualidade do Ar (Primavera-PA)
 O AirWatch é uma plataforma de monitoramento ambiental desenvolvida para acompanhar em tempo real os indicadores de temperatura, umidade e qualidade do ar na cidade de Primavera, Pará. O projeto foi concebido no contexto do curso de Engenharia de Software, unindo persistência de dados relacional com uma interface moderna e intuitiva.
 
